@@ -1,6 +1,6 @@
-# Healtheon
+# OncoBrief (Health-a-thon 2026)
 
-Clinician-facing consultation-readiness tool for oncologists (Health-a-thon 2026, Cancer Care · NCG). It gives a doctor a short, chronological, non-diagnostic brief of a patient's records before each consultation.
+Clinician-facing consultation-readiness tool for oncologists (Health-a-thon 2026, Cancer Care · NCG track, team TripleT). It gives a doctor a short, chronological, non-diagnostic brief of a patient's records before each consultation.
 
 ## Architecture
 One central database per hospital, one backend, three apps (Patient, Staff, Doctor).
@@ -17,11 +17,18 @@ Open `mvp/index.html` in a browser.
 ## Planned stack (month build)
 FastAPI + PostgreSQL, object storage for files, Tesseract OCR, embeddings + vector search for retrieval, one LLM API call for summarisation, React web app (html5-qrcode for scanning).
 
+## Round 2
+
+The team took OncoBrief into Round 2 as a full application: patient, doctor/nurse and staff apps around one consented patient folder, with check-ins in English, Hindi and Marathi, source-linked briefs, a consultation scribe, triage and scheduling, and a strict rule that **AI suggests, the treating doctor signs anything clinical**. Stack: FastAPI backend, React (Vite) PWA frontends, local OCR, Docker, CI.
+
+- Full Round 2 implementation (team repository): [SachinBudania781/oncobrief](https://github.com/SachinBudania781/oncobrief)
+- Round 2 feature plan: [`docs/OncoBrief_Round2_Feature_Plan.pdf`](docs/OncoBrief_Round2_Feature_Plan.pdf)
+
 ## Repo layout
 ```
-mvp/index.html
-docs/supporting_doc.md
-docs/video_script.md
+mvp/index.html                        Round 1 single-file clickable prototype
+docs/supporting_doc.md                Round 1 solution write-up
+docs/OncoBrief_Round2_Feature_Plan.pdf
 ```
 
 ## Scope
