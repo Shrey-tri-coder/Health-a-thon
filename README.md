@@ -21,12 +21,14 @@ FastAPI + PostgreSQL, object storage for files, Tesseract OCR, embeddings + vect
 
 The team took OncoBrief into Round 2 as a full application: patient, doctor/nurse and staff apps around one consented patient folder, with check-ins in English, Hindi and Marathi, source-linked briefs, a consultation scribe, triage and scheduling, and a strict rule that **AI suggests, the treating doctor signs anything clinical**. Stack: FastAPI backend, React (Vite) PWA frontends, local OCR, Docker, CI.
 
+- Round 2 feature plan (23 pages): [`docs/round2_feature_plan.pdf`](docs/round2_feature_plan.pdf)
 - Full Round 2 implementation (team repository): [SachinBudania781/oncobrief](https://github.com/SachinBudania781/oncobrief)
 
 ## Repo layout
 ```
 mvp/index.html                        Round 1 single-file clickable prototype
 docs/supporting_doc.md                Round 1 solution write-up
+docs/round2_feature_plan.pdf          Round 2 feature plan
 ```
 
 ## Scope
